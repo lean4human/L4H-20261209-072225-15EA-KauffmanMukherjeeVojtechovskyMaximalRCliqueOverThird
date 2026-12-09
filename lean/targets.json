@@ -24,6 +24,30 @@
           "value": "三分之一的阈值衡量连通 rack 中由右平移两两交换的元素构成的子集可以有多大。两元例子中的这类子集可以取整个底集。"
         }
       },
+      "review": {
+        "boundary_cases": "The target excludes carrier sizes zero and one. Equal right translations are allowed. The full carrier is allowed as the maximal R-clique. Equality at exactly one third is excluded.",
+        "correspondence": {
+          "conclusion": "The existence assertion has positive polarity and requires the strict comparison |Q| < 3|C| on the same rack and maximal clique.",
+          "correspondence": "Passing between a right-bijective multiplication and the family of its right permutations preserves the action, clique predicate and inclusion. Every finite subset is represented by a finset. Clearing the positive denominator preserves the strict comparison.",
+          "definitions": "The finite rack is encoded by its right permutations and right self-distributivity. Their generated subgroup acts transitively. An R-clique is a subset whose members index pairwise commuting right permutations, with maximality taken under inclusion.",
+          "hypotheses": "The existential carrier is finite of cardinality at least two and its operation is a connected rack. The candidate finite subset satisfies pairwise R-commutation and inclusion-maximality.",
+          "reviewer": "site-review-wYCaeItk43yIT1_WLhaOasJQLpQNil6-G4ipqTqez1E",
+          "scope": "This entry formalizes the first threshold in Problem 5.25. Its stronger parenthetical one-half threshold has a separate entry. The rack uses the definitions in §4 and §§5.2–5.4, and Example 5.4 together with Lemma 5.8 yields an affirmative answer.",
+          "source_statement": "Kauffman, Mukherjee and Vojtěchovský, Algebraic invariants of multi-virtual links, arXiv:2504.09368v1, §5.5, printed p. 21, Problem 5.25, ask for a finite connected rack Q of size greater than one with an inclusion-maximal R-clique above one third of the size of Q."
+        },
+        "dependencies": "The target imports Mathlib at 56a005855ea17e0b0958f73ec801ae140b0a1679 on Lean 4.35.0. The proof independently compiles from the frozen target and Mathlib without a TrureTuring import.",
+        "domains": "A finite underlying set Q is represented in Type with an explicit Fintype witness. Relabelling by Fin n represents any finite carrier. The family has type Q → Equiv.Perm Q. Finset Q represents every subset of Q.",
+        "evidence": {
+          "audit_sha256": "28f9185cc4327cbbc1c6e5a515fab357ac7c293511e5a1d60cb7801e97d4a205",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3254675439661c18c36ffbc549e18507b380ef1a9ae5abebf4e3bee9b02002d6"
+        },
+        "nonvacuity": "In Example 5.4, Q is the two-element set with x*y = x+1 modulo 2. The shared transposition generates a transitive action. Taking C = Q gives an inclusion-maximal clique and 2 < 6.",
+        "preparer": "site-publication-8fc7128b8bef990e294339565a29816346fc3f5a",
+        "reviewer": "site-review-wYCaeItk43yIT1_WLhaOasJQLpQNil6-G4ipqTqez1E",
+        "source_sha256": "ae40789016bb0741ef51d84120531c59b3227a7c44f711faf29c22b6ba01d15c",
+        "target_digest": "964728a82b3d7bad43549b06e4c2415d3a8430f0c576c7e94a356ec039ee55ec"
+      },
       "source": {
         "authors": [
           "Louis H. Kauffman",
@@ -36,7 +60,7 @@
         "revision": "8fc7128b8bef990e294339565a29816346fc3f5a",
         "sha256": "ae40789016bb0741ef51d84120531c59b3227a7c44f711faf29c22b6ba01d15c"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "964728a82b3d7bad43549b06e4c2415d3a8430f0c576c7e94a356ec039ee55ec"
     }
   }
