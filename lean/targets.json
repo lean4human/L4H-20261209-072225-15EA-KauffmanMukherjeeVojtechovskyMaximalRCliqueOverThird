@@ -9,5 +9,35 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-072225-15EA-KauffmanMukherjeeVojtechovskyMaximalRCliqueOverThird",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Does there exist a finite connected rack $(Q,*)$ with $|Q|>1$ and an inclusion-maximal $R$-clique $C\\subseteq Q$ such that $|C|>|Q|/3$?",
+          "title": "Kauffman–Mukherjee–Vojtěchovský Problem 5.25 on maximal R-cliques larger than one third",
+          "value": "The one-third threshold measures how large a set of elements with commuting right translations can be in a connected rack. The two-element example attains the full carrier size."
+        },
+        "zh": {
+          "statement": "是否存在一个满足 $|Q|>1$ 的有限连通 rack $(Q,*)$，以及一个按包含关系极大的 $R$-团 $C\\subseteq Q$，使得 $|C|>|Q|/3$？",
+          "title": "Kauffman–Mukherjee–Vojtěchovský 问题 5.25：大小超过底集三分之一的极大 R-团",
+          "value": "三分之一的阈值衡量连通 rack 中由右平移两两交换的元素构成的子集可以有多大。两元例子中的这类子集可以取整个底集。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Louis H. Kauffman",
+          "Sujoy Mukherjee",
+          "Petr Vojtěchovský"
+        ],
+        "locator": "arXiv:2504.09368v1, §5.5, printed p. 21, Problem 5.25, the strict one-third threshold.",
+        "path": "README.md",
+        "prior_credit": "Kauffman, Mukherjee, and Vojtěchovský pose the question and give the rack on Z/2Z with x*y=x+1 in Example 5.4. Its single distinct right translation is the transposition of the two elements, so Lemma 5.8 gives connectedness. All right translations commute, and the entire carrier is an inclusion-maximal R-clique of size two. Thus the example directly gives an affirmative answer for the one-third threshold by the definitions in the same preprint.",
+        "revision": "8fc7128b8bef990e294339565a29816346fc3f5a",
+        "sha256": "ae40789016bb0741ef51d84120531c59b3227a7c44f711faf29c22b6ba01d15c"
+      },
+      "state": "preparing",
+      "target_digest": "964728a82b3d7bad43549b06e4c2415d3a8430f0c576c7e94a356ec039ee55ec"
+    }
+  }
 }
